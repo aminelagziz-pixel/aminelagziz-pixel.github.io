@@ -6,23 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amine Lagziz | Ingénieur Électronique, IA & Mathématiques</title>
     <meta name="description" content="Portfolio d'Amine Lagziz à Meknès : conception PCB, robotique, IA, accompagnement PFE et mathématiques.">
-    <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Amine Lagziz",
-      "alternateName": "أمين لكزيز",
-      "url": "https://github.io",
-      "telephone": "+212613825606",
-      "address": { "@type": "PostalAddress", "addressLocality": "Meknès", "addressCountry": "MA" },
-      "sameAs": [
-        "https://youtube.com",
-        "https://linkedin.com",
-        "https://amazon.com",
-        "https://g.page"
-      ]
-    }
-    </script>
+    <script id="schema-data" type="application/ld+json"></script>
     <style>
         body { font-family: system-ui, sans-serif; background: #0f172a; color: #f8fafc; padding: 20px; margin: 0; line-height: 1.6; }
         .card { max-width: 780px; margin: 18px auto; background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 26px; }
@@ -45,12 +29,12 @@
         <h1>Amine Lagziz | أمين لكزيز</h1>
         <p class="sub">Ingénieur Électronique (PCB) • Formateur Robotique & IA • Professeur de Mathématiques à Meknès</p>
         <div class="links">
-            <a href="https://wa.me" class="wa" target="_blank">💬 WhatsApp</a>
-            <a href="https://g.page" class="gg" target="_blank">⭐ Google & Avis</a>
-            <a href="https://youtube.com" class="yt" target="_blank">🎥 YouTube</a>
-            <a href="https://linkedin.com" target="_blank">💼 LinkedIn</a>
-            <a href="https://amazon.com" class="amz" target="_blank">📚 Livre Amazon</a>
-            <a href="https://superprof.ma" class="sp" target="_blank">🎓 Superprof</a>
+            <a id="btn-wa" href="#" class="wa" target="_blank" rel="noopener">💬 WhatsApp</a>
+            <a id="btn-gg" href="#" class="gg" target="_blank" rel="noopener">⭐ Google & Avis</a>
+            <a id="btn-yt" href="#" class="yt" target="_blank" rel="noopener">🎥 YouTube</a>
+            <a id="btn-in" href="#" target="_blank" rel="noopener">💼 LinkedIn</a>
+            <a id="btn-amz" href="#" class="amz" target="_blank" rel="noopener">📚 Livre Amazon</a>
+            <a id="btn-sp" href="#" class="sp" target="_blank" rel="noopener">🎓 Superprof</a>
         </div>
     </div>
 
@@ -66,11 +50,11 @@
     <div class="card">
         <h2>📚 Publication sur Amazon</h2>
         <div class="book">
-            <img src="https://media-amazon.com" alt="Guide Prompt Engineering">
+            <img id="book-cover" src="" alt="Guide Prompt Engineering">
             <div style="flex:1; min-width:220px;">
                 <strong>Prompt Engineering Guide (+1000 ChatGPT Prompts)</strong>
                 <p style="margin:6px 0 12px; color:#cbd5e1; font-size:0.95rem;">Ouvrage pratique de 178 pages (ISBN : 979-8316667567) pour maîtriser l'IA générative.</p>
-                <a href="https://amazon.com" target="_blank" style="background:#f59e0b; color:#0f172a; padding:8px 14px; border-radius:6px; text-decoration:none; font-weight:700;">🛒 Découvrir sur Amazon</a>
+                <a id="btn-book" href="#" target="_blank" rel="noopener" style="background:#f59e0b; color:#0f172a; padding:8px 14px; border-radius:6px; text-decoration:none; font-weight:700;">🛒 Découvrir sur Amazon</a>
             </div>
         </div>
     </div>
@@ -81,5 +65,37 @@
     </div>
 
     <footer>Contact : aminelagziz@gmail.com • Tél / WhatsApp : +212 6 13 82 56 06 • © 2026 Amine Lagziz</footer>
+
+    <script>
+        const p = "https://";
+        const u = {
+            site: p + "aminelagziz-pixel.github.io/",
+            wa: p + "wa.me/212613825606",
+            gg: p + "g.page/r/CW_yStKWLlNEECE/review",
+            yt: p + "https://youtube.com",
+            li: p + "https://linkedin.com",
+            amz: p + "https://amazon.com",
+            sp: p + "www.superprof.ma/formation-intensive-robotique-conception-pcb-projets-concrets-prototypage-suivi-pfe-personnalise.html",
+            img: p + "https://media-amazon.com"
+        };
+        document.getElementById("btn-wa").href = u.wa;
+        document.getElementById("btn-gg").href = u.gg;
+        document.getElementById("btn-yt").href = u.yt;
+        document.getElementById("btn-in").href = u.li;
+        document.getElementById("btn-amz").href = u.amz;
+        document.getElementById("btn-book").href = u.amz;
+        document.getElementById("btn-sp").href = u.sp;
+        document.getElementById("book-cover").src = u.img;
+        document.getElementById("schema-data").textContent = JSON.stringify({
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "name": "Amine Lagziz",
+            "alternateName": "أمين لكزيز",
+            "url": u.site,
+            "telephone": "+212613825606",
+            "address": { "@type": "PostalAddress", "addressLocality": "Meknès", "addressCountry": "MA" },
+            "sameAs": [u.yt, u.li, u.amz, u.gg, u.sp]
+        });
+    </script>
 </body>
 </html>
