@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://sitemaps.org">
+  <url>
+    <loc>https://github.io</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+</urlset>
+يُرجى استخدام الرمز البرمجي بحذر.
+4. اضغط على Commit changes لحفظ الملف.
+
+الخطوة الأخيرة (في Google Search Console):
+
+بعد رفع الملفين، افتح حسابك في Google Search Console، اذهب إلى قسم Sitemaps (ملفات Sitemap) في القائمة الجانبية، اكتب sitemap.xml في الخانة المخصصة واضغط Submit (إرسال) ليقوم جوجل بقراءة موقعك وفهرسته فوراً.
+هل قمت بإنشاء الملفين ورفعهما في مستودعك، أم تود أن ننتقل لإضافة قسم معرض المشاريع والدارات المطبوعة (Portfolio) داخل موقعك؟
